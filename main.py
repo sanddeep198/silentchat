@@ -5,6 +5,28 @@
 # Main application controller
 # Manages all screens and core systems
 # ============================================================
+# main.py
+# ============================================================
+# SILENTCHAT - MAIN APPLICATION
+# ============================================================
+
+import sys
+import os
+
+# Fix paths for both .py and .exe modes
+if getattr(sys, 'frozen', False):
+    # Running as .exe — PyInstaller 6.x uses _internal folder
+    BASE_DIR = sys._MEIPASS
+else:
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+os.chdir(BASE_DIR)
+
+# ── Now all other imports ──
+import tkinter as tk
+from tkinter import messagebox
+import joblib
+# ... rest of your existing imports stay exactly as they are
 
 import tkinter as tk
 from tkinter import messagebox
