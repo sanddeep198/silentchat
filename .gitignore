@@ -1,0 +1,36 @@
+# ── Personal user data — never upload ──
+data/users/
+data/images/user_pictures/
+
+# ── User-specific trained models — never upload ──
+models/gesture_models/*_hand_adaptive_model.pkl
+
+# ── Keep these essential files ──
+!models/gesture_models/basic_model.pkl
+!data/images/basic_gestures/
+!data/gesture_samples/
+!data/sounds/
+!data/images/hand_signs/
+
+# ── Python environment ──
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.spec
+
+# ── IDE files ──
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ── OS files ──
+.DS_Store
+Thumbs.db
+desktop.ini
